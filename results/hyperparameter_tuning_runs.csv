@@ -1,0 +1,81 @@
+Algorithm,Config_ID,Parameters,Seed,Best_Distance,Runtime,Evaluations
+SA,1,"{""initial_temperature"": 10, ""min_temperature"": 0.01}",101,617.5556738077114,0.27155559975653887,10000
+SA,1,"{""initial_temperature"": 10, ""min_temperature"": 0.01}",102,615.7763718189175,0.3411460001952946,10000
+SA,1,"{""initial_temperature"": 10, ""min_temperature"": 0.01}",103,622.2482001376802,0.196567100007087,10000
+SA,1,"{""initial_temperature"": 10, ""min_temperature"": 0.01}",104,614.5221369699271,0.2095242002978921,10000
+SA,1,"{""initial_temperature"": 10, ""min_temperature"": 0.01}",105,611.4597558623302,0.25067989993840456,10000
+SA,2,"{""initial_temperature"": 10, ""min_temperature"": 0.1}",101,616.7248622530657,0.2295236000791192,10000
+SA,2,"{""initial_temperature"": 10, ""min_temperature"": 0.1}",102,581.8186279088172,0.27266830019652843,10000
+SA,2,"{""initial_temperature"": 10, ""min_temperature"": 0.1}",103,577.6868878303254,0.26196480030193925,10000
+SA,2,"{""initial_temperature"": 10, ""min_temperature"": 0.1}",104,591.8132365167569,0.30320110032334924,10000
+SA,2,"{""initial_temperature"": 10, ""min_temperature"": 0.1}",105,592.519289388255,0.2726985001936555,10000
+SA,3,"{""initial_temperature"": 50, ""min_temperature"": 0.01}",101,599.9267659567379,0.24599350010976195,10000
+SA,3,"{""initial_temperature"": 50, ""min_temperature"": 0.01}",102,608.9841740649043,0.249768799636513,10000
+SA,3,"{""initial_temperature"": 50, ""min_temperature"": 0.01}",103,563.023010220356,0.19659220008179545,10000
+SA,3,"{""initial_temperature"": 50, ""min_temperature"": 0.01}",104,594.4480148651717,0.28280509961768985,10000
+SA,3,"{""initial_temperature"": 50, ""min_temperature"": 0.01}",105,582.7254585495605,0.25506530003622174,10000
+SA,4,"{""initial_temperature"": 50, ""min_temperature"": 0.1}",101,617.1308432646422,0.3674741997383535,10000
+SA,4,"{""initial_temperature"": 50, ""min_temperature"": 0.1}",102,583.615573270952,0.23261329997330904,10000
+SA,4,"{""initial_temperature"": 50, ""min_temperature"": 0.1}",103,580.2931477711257,0.23382830014452338,10000
+SA,4,"{""initial_temperature"": 50, ""min_temperature"": 0.1}",104,618.6274011375372,0.2573502999730408,10000
+SA,4,"{""initial_temperature"": 50, ""min_temperature"": 0.1}",105,607.8236024906711,0.2803683001548052,10000
+SA,5,"{""initial_temperature"": 100, ""min_temperature"": 0.01}",101,600.7396717347483,0.19322129990905523,10000
+SA,5,"{""initial_temperature"": 100, ""min_temperature"": 0.01}",102,575.7171864034782,0.3692056001164019,10000
+SA,5,"{""initial_temperature"": 100, ""min_temperature"": 0.01}",103,576.1029432851304,0.26354119973257184,10000
+SA,5,"{""initial_temperature"": 100, ""min_temperature"": 0.01}",104,590.0007965164625,0.3293542000465095,10000
+SA,5,"{""initial_temperature"": 100, ""min_temperature"": 0.01}",105,567.7778278750304,0.24055430013686419,10000
+SA,6,"{""initial_temperature"": 100, ""min_temperature"": 0.1}",101,624.7911820049147,0.2734456001780927,10000
+SA,6,"{""initial_temperature"": 100, ""min_temperature"": 0.1}",102,622.7915420113115,0.25080280005931854,10000
+SA,6,"{""initial_temperature"": 100, ""min_temperature"": 0.1}",103,583.3035476630864,0.35970670031383634,10000
+SA,6,"{""initial_temperature"": 100, ""min_temperature"": 0.1}",104,601.6821709800132,0.2779438002035022,10000
+SA,6,"{""initial_temperature"": 100, ""min_temperature"": 0.1}",105,583.7499049756052,0.2392903002910316,10000
+SA,7,"{""initial_temperature"": 1000, ""min_temperature"": 0.01}",101,647.5071827716596,0.30196559987962246,10000
+SA,7,"{""initial_temperature"": 1000, ""min_temperature"": 0.01}",102,591.0129413538924,0.28016560012474656,10000
+SA,7,"{""initial_temperature"": 1000, ""min_temperature"": 0.01}",103,582.6494815764249,0.259737899992615,10000
+SA,7,"{""initial_temperature"": 1000, ""min_temperature"": 0.01}",104,636.3688988320934,0.2557291998527944,10000
+SA,7,"{""initial_temperature"": 1000, ""min_temperature"": 0.01}",105,606.2359972917861,0.2762168999761343,10000
+SA,8,"{""initial_temperature"": 1000, ""min_temperature"": 0.1}",101,608.4399750383236,0.24538009986281395,10000
+SA,8,"{""initial_temperature"": 1000, ""min_temperature"": 0.1}",102,615.3135768079082,0.3350705001503229,10000
+SA,8,"{""initial_temperature"": 1000, ""min_temperature"": 0.1}",103,653.5537084920572,0.22717970004305243,10000
+SA,8,"{""initial_temperature"": 1000, ""min_temperature"": 0.1}",104,617.7136359044356,0.26827900018543005,10000
+SA,8,"{""initial_temperature"": 1000, ""min_temperature"": 0.1}",105,592.2973019447797,0.21529549965634942,10000
+GA,1,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 50, ""tournament_size"": 3}",101,811.2056236463259,0.8487793998792768,10000
+GA,1,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 50, ""tournament_size"": 3}",102,708.5119796283896,0.7058175001293421,10000
+GA,1,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 50, ""tournament_size"": 3}",103,669.1322425496879,0.6797034996561706,10000
+GA,1,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 50, ""tournament_size"": 3}",104,762.7631290121979,0.6008796002715826,10000
+GA,1,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 50, ""tournament_size"": 3}",105,667.202203261003,0.7141324002295732,10000
+GA,2,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 50, ""tournament_size"": 3}",101,713.7986214144561,0.8010932998731732,10000
+GA,2,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 50, ""tournament_size"": 3}",102,671.8595580838878,0.8680317001417279,10000
+GA,2,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 50, ""tournament_size"": 3}",103,711.2722915800823,0.8151297001168132,10000
+GA,2,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 50, ""tournament_size"": 3}",104,640.8860344788668,0.8043043999932706,10000
+GA,2,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 50, ""tournament_size"": 3}",105,652.8552363884694,0.8348427000455558,10000
+GA,3,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 50, ""tournament_size"": 3}",101,669.1330356245045,0.8279140000231564,10000
+GA,3,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 50, ""tournament_size"": 3}",102,753.2088110418205,0.7971198000013828,10000
+GA,3,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 50, ""tournament_size"": 3}",103,689.9803066097919,0.6336480001918972,10000
+GA,3,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 50, ""tournament_size"": 3}",104,709.549732954569,0.7865046998485923,10000
+GA,3,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 50, ""tournament_size"": 3}",105,752.3747059159535,0.6680188002064824,10000
+GA,4,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 50, ""tournament_size"": 3}",101,815.4352588691704,0.7833075001835823,10000
+GA,4,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 50, ""tournament_size"": 3}",102,693.296550517822,0.8039110000245273,10000
+GA,4,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 50, ""tournament_size"": 3}",103,691.6930213913099,0.7987617999315262,10000
+GA,4,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 50, ""tournament_size"": 3}",104,643.9424304000227,0.7358077000826597,10000
+GA,4,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 50, ""tournament_size"": 3}",105,779.7478488904853,0.796397500205785,10000
+GA,5,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 100, ""tournament_size"": 3}",101,767.0426813967758,0.7735134996473789,10000
+GA,5,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 100, ""tournament_size"": 3}",102,962.0317440287521,0.7263146000914276,10000
+GA,5,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 100, ""tournament_size"": 3}",103,867.267611493222,0.7058088001795113,10000
+GA,5,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 100, ""tournament_size"": 3}",104,802.0572153484554,0.9207228999584913,10000
+GA,5,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 100, ""tournament_size"": 3}",105,816.8454352899245,0.5990242999978364,10000
+GA,6,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 100, ""tournament_size"": 3}",101,816.1695054398256,0.7346547995693982,10000
+GA,6,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 100, ""tournament_size"": 3}",102,974.403761933678,0.797469399869442,10000
+GA,6,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 100, ""tournament_size"": 3}",103,861.4030001761981,1.090216999873519,10000
+GA,6,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 100, ""tournament_size"": 3}",104,900.3121460346367,0.7903436999768019,10000
+GA,6,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 100, ""tournament_size"": 3}",105,886.1667057072317,0.868537999689579,10000
+GA,7,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 100, ""tournament_size"": 3}",101,821.7915415047588,0.7895534997805953,10000
+GA,7,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 100, ""tournament_size"": 3}",102,814.4804400386007,0.7370895999483764,10000
+GA,7,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 100, ""tournament_size"": 3}",103,765.3617961103446,0.7548503000289202,10000
+GA,7,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 100, ""tournament_size"": 3}",104,807.7553109095414,0.7811377998441458,10000
+GA,7,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 100, ""tournament_size"": 3}",105,790.4879693370707,0.7946727997623384,10000
+GA,8,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 100, ""tournament_size"": 3}",101,938.4985258629137,0.8149632001295686,10000
+GA,8,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 100, ""tournament_size"": 3}",102,1014.0261824813056,0.8067896999418736,10000
+GA,8,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 100, ""tournament_size"": 3}",103,912.5559159172067,0.8355138003826141,10000
+GA,8,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 100, ""tournament_size"": 3}",104,979.7660746713384,0.7720792000181973,10000
+GA,8,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 100, ""tournament_size"": 3}",105,1077.9789194985622,0.7479233001358807,10000

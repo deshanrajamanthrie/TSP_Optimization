@@ -1,0 +1,17 @@
+Algorithm,Config_ID,Parameters,Runs,Best_Distance,Mean_Distance,Std_Distance,Mean_Runtime
+GA,2,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 50, ""tournament_size"": 3}",5,640.8860344788668,678.1343483891525,33.30130266005371,0.8246803600341082
+GA,3,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 50, ""tournament_size"": 3}",5,669.1330356245045,714.8493184293278,37.47044584764224,0.7426410600543022
+GA,1,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 50, ""tournament_size"": 3}",5,667.202203261003,723.7630356195208,62.416863712531566,0.7098624800331891
+GA,4,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 50, ""tournament_size"": 3}",5,643.9424304000227,724.823022013762,70.46364225860586,0.7836371000856162
+GA,7,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 100, ""tournament_size"": 3}",5,765.3617961103446,799.9754115800632,22.555377104199902,0.7714607998728752
+GA,5,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.2, ""population_size"": 100, ""tournament_size"": 3}",5,767.0426813967758,843.048937511426,75.64282550133255,0.7450768199749291
+GA,6,"{""crossover_rate"": 0.8, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 100, ""tournament_size"": 3}",5,816.1695054398256,887.6910238583139,58.066993639544755,0.856244579795748
+GA,8,"{""crossover_rate"": 0.9, ""elite_size"": 2, ""mutation_rate"": 0.4, ""population_size"": 100, ""tournament_size"": 3}",5,912.5559159172067,984.5651236862653,65.04725117823942,0.7954538401216269
+SA,5,"{""initial_temperature"": 100, ""min_temperature"": 0.01}",5,567.7778278750304,582.06768516297,13.149946195296936,0.27917531998828055
+SA,3,"{""initial_temperature"": 50, ""min_temperature"": 0.01}",5,563.023010220356,589.821484731346,17.742899818706963,0.2460449798963964
+SA,2,"{""initial_temperature"": 10, ""min_temperature"": 0.1}",5,577.6868878303254,592.112580779444,15.166455592703569,0.2680112602189183
+SA,4,"{""initial_temperature"": 50, ""min_temperature"": 0.1}",5,580.2931477711257,601.4981135869856,18.352400132143245,0.2743268799968064
+SA,6,"{""initial_temperature"": 100, ""min_temperature"": 0.1}",5,583.3035476630864,603.2636695269863,20.164735348461512,0.28023784020915626
+SA,7,"{""initial_temperature"": 1000, ""min_temperature"": 0.01}",5,582.6494815764249,612.7549003651714,28.226260713342093,0.27476303996518253
+SA,1,"{""initial_temperature"": 10, ""min_temperature"": 0.01}",5,611.4597558623302,616.3124277193133,3.9943702909909558,0.2538945600390434
+SA,8,"{""initial_temperature"": 1000, ""min_temperature"": 0.1}",5,592.2973019447797,617.4636396375009,22.483045911829958,0.25824095997959373

@@ -1,0 +1,21 @@
+{
+    "SA": {
+        "initial_temperature": 100,
+        "min_temperature": 0.01
+    },
+    "GA": {
+        "crossover_rate": 0.8,
+        "elite_size": 2,
+        "mutation_rate": 0.4,
+        "population_size": 50,
+        "tournament_size": 3
+    },
+    "evaluation_budget": 10000,
+    "tuning_seeds": [
+        101,
+        102,
+        103,
+        104,
+        105
+    ]
+}
